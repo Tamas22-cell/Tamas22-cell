@@ -5,9 +5,10 @@
 Building and exploring **AI agents, LLM systems, cloud engineering, quantum computing, blockchain and Web3**.
 
 ### Featured projects
-- [AI Engineering Cloud Platform](https://github.com/Tamas22-cell/ai-engineering-cloud-platform)
-- [Production Quantum Engineering Lab](https://github.com/Tamas22-cell/production-quantum-engineering-lab)
-- [Quantum AI Showcase](https://github.com/Tamas22-cell/quantum-ai-showcase)
-- [Autonomous Quantum Financial Research](https://github.com/Tamas22-cell/Autonomous-Quantum-Financial-Research)
+
+- **[AI Engineering Cloud Platform](https://github.com/Tamas22-cell/ai-engineering-cloud-platform)** — Full-stack AI platform with private RAG, agent workflows, MCP integration, MLOps and deployment checks. [Open live demo](https://ai-engineering-cloud-platform.vercel.app/).
+- **[Production Quantum Engineering Lab](https://github.com/Tamas22-cell/production-quantum-engineering-lab)** — Qiskit circuit simulation, automated tests, and small VQE/QAOA examples. The optimization examples are illustrative, with no quantum-advantage claim.
+- **[Quantum AI Showcase](https://github.com/Tamas22-cell/quantum-ai-showcase)** — Live portfolio site presenting AI and quantum-computing projects.
+- **[Autonomous Quantum Financial Research](https://github.com/Tamas22-cell/Autonomous-Quantum-Financial-Research)** — Experimental research architecture for multi-agent financial analysis and classical/quantum portfolio methods. Full end-to-end integration and performance claims are not independently verified.
 
 [Explore all repositories](https://github.com/Tamas22-cell?tab=repositories)
